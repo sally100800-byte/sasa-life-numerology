@@ -1,0 +1,15 @@
+{
+  "name": "SASA 生命靈數批算系統",
+  "short_name": "SASA生命靈數",
+  "description": "SASA生命靈數、九宮格、連線、人際配對與流年分析",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5effc",
+  "theme_color": "#d9d1f5",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

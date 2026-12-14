@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#d9d1f5"><meta name="description" content="SASA生命靈數批算系統：生命靈數、九宮格、連線、人際配對與流年分析">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<title>SASA 生命靈數批算系統</title>
+<style>
+:root{--ink:#4d4661;--purple:#8069a7;--pink:#d99dc9;--blue:#8eb9e9;--gold:#cba86c;--paper:rgba(255,255,255,.82);--line:rgba(145,119,181,.2)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC",sans-serif;background:#eee8fa url('background.jpg') center/cover fixed no-repeat;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(145deg,rgba(202,219,255,.46),rgba(255,229,247,.55) 52%,rgba(255,255,255,.36));z-index:-1}
+header{padding:28px 16px 20px;text-align:center}.brand{font-family:Georgia,serif;letter-spacing:5px;color:#80699f;font-size:14px;font-weight:700}.brandname{font-size:clamp(28px,6vw,42px);letter-spacing:3px;margin:8px 0 4px;color:#776095;font-weight:800}.subtitle{font-size:13px;letter-spacing:2px;color:#927eae}
+.wrap{width:min(1050px,calc(100% - 24px));margin:0 auto 50px}.panel{background:var(--paper);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:22px;box-shadow:0 12px 40px rgba(113,91,150,.12);padding:20px;margin-bottom:16px}.panel h2{font-size:19px;margin:0 0 16px;color:#786197}.gridform{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.field label{display:block;font-size:12px;color:#81748f;margin:0 0 6px}.field input,.field select{width:100%;border:1px solid #ded4ed;background:rgba(255,255,255,.85);border-radius:12px;padding:12px;color:#4d4661;font:inherit;min-width:0}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.btn{border:0;border-radius:999px;padding:12px 20px;background:linear-gradient(110deg,#a99bd7,#d6a9d0);color:white;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 5px 14px #aa94c544}.btn.secondary{background:#fff;color:#816b9e;border:1px solid #d9cde9;box-shadow:none}.btn:active{transform:translateY(1px)}.hint{font-size:12px;line-height:1.7;color:#8a8095;margin-top:10px}.tabs{display:flex;gap:8px;overflow:auto;padding:2px 0 12px}.tab{white-space:nowrap;border:1px solid #dfd5ed;border-radius:999px;padding:9px 15px;color:#80699f;background:#ffffffa8;cursor:pointer}.tab.active{background:#8f7ab5;color:#fff;border-color:#8f7ab5}.tabcontent{display:none}.tabcontent.active{display:block}.heroresult{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metric{border-radius:18px;padding:17px;background:linear-gradient(135deg,#f7f2ff,#fff4fa);border:1px solid #e8dff2}.metric small{display:block;color:#9485a6}.metric strong{font-size:34px;color:#8166a8;display:block;margin-top:3px}.metric p{margin:5px 0 0;font-size:13px;color:#766b83}.ninegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:430px;margin:12px auto}.cell{min-height:96px;border-radius:14px;background:rgba(255,255,255,.8);border:1px solid #e4d9ef;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;position:relative}.cell .num{font-size:35px;font-weight:700;color:#8b78ae}.cell .marks{font-size:11px;color:#8e7d9f;line-height:1.6;text-align:center}.cell.missing .num{color:#c8bdd5}.pill{display:inline-block;border-radius:999px;padding:5px 10px;background:#f2eafa;color:#80699f;font-size:12px;margin:3px}.lineitem{padding:12px 0;border-bottom:1px solid var(--line)}.lineitem:last-child{border:0}.lineitem b{color:#8169a6}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}.copy{white-space:pre-wrap;line-height:1.85;font-size:14px}.table{width:100%;border-collapse:collapse;font-size:13px}.table td,.table th{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.table th{color:#81699e;width:28%}.notice{padding:12px 14px;background:#fff9e9;border:1px solid #f1e2bb;border-radius:13px;color:#806b4c;font-size:12px;line-height:1.7}.resulttitle{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.hidden{display:none!important}footer{text-align:center;color:#8e829d;font-size:11px;padding:10px 20px 30px}
+@media(max-width:680px){.gridform{grid-template-columns:repeat(2,minmax(0,1fr))}.panel{padding:16px;border-radius:18px}.twocol{grid-template-columns:1fr}.cell{min-height:82px}.heroresult{grid-template-columns:1fr 1fr}}
+@media print{body{background:white}.panel{box-shadow:none;break-inside:avoid}.tabs,.actions,.no-print,header{display:none!important}.tabcontent{display:block!important}.wrap{width:100%;margin:0}.panel{border:1px solid #ddd;background:white}.cell{background:white}}
+</style></head>
+<body>
+<header><div class="brand">S A S A  A E S T H E T I C S</div><div class="brandname">生命靈數批算系統</div><div class="subtitle">LIFE NUMEROLOGY · DISCOVER YOURSELF</div></header>
+<main class="wrap">
+<section class="panel">
+<h2>✧ 個人基本資料</h2>
+<div class="gridform">
+<div class="field" style="grid-column:span 2"><label for="clientName">姓名／客戶名稱</label><input id="clientName" placeholder="請輸入姓名"></div>
+<div class="field"><label for="birth">出生日期（西元）</label><input id="birth" type="date" value="1991-12-11"></div>
+<div class="field"><label for="talent">天賦數（選填）</label><input id="talent" inputmode="numeric" maxlength="1" placeholder="教材規則待補"></div>
+</div>
+<div class="actions"><button class="btn" id="calcBtn">開始批算</button><button class="btn secondary" id="resetBtn">清除資料</button><button class="btn secondary" id="installBtn" hidden>安裝到桌面</button><button class="btn secondary" id="printBtn">列印／儲存 PDF</button></div>
+<div class="hint">生命靈數依出生年月日所有數字相加，再化為個位數。天賦數算法目前尚未收到完整教材，先提供選填欄位，不擅自推定；輸入後會納入九宮格。</div>
+<div id="error" class="hint" style="color:#bd587d"></div>
+</section>
+<section class="panel" id="results">
+<div class="resulttitle"><h2>✧ 命盤分析結果</h2><span id="personLabel" class="pill">示範資料：1991/12/11</span></div>
+<div class="heroresult"><div class="metric"><small>生命靈數／生涯運數</small><strong id="lifeNumber">7</strong><p id="sumText">總和 25 → 7</p></div><div class="metric"><small>流年數（依今日日期）</small><strong id="yearNumber">—</strong><p id="yearSeason">計算後顯示</p></div></div>
+<div class="tabs no-print" style="margin-top:18px">
+<button class="tab active" data-tab="chart">九宮格命盤</button><button class="tab" data-tab="personality">數字性格</button><button class="tab" data-tab="connections">連線與缺數</button><button class="tab" data-tab="relationship">人際配對</button><button class="tab" data-tab="yearly">流年流月流日</button><button class="tab" data-tab="benefit">貴人密碼</button>
+</div>
+<div class="tabcontent active" id="chart"><div class="twocol"><div><h3 style="text-align:center;color:#81699e">九宮格命盤</h3><div class="ninegrid" id="ninegrid"></div><div id="legend" class="hint" style="text-align:center">● 生辰數　▲ 天賦數　■ 生涯運數</div></div><div><h3 style="color:#81699e">命盤摘要</h3><div id="chartSummary" class="copy"></div><div class="notice" style="margin-top:12px">天賦數目前尚無完整計算公式。若有教材指定數字，可於上方手動輸入；未輸入時不會自行補算。</div></div></div></div>
+<div class="tabcontent" id="personality"><div id="personalityText" class="copy"></div></div>
+<div class="tabcontent" id="connections"><div id="connectionsText" class="copy"></div></div>
+<div class="tabcontent" id="relationship"><h3 style="color:#81699e">兩人本命數配對</h3><div class="field"><label for="otherBirth">輸入另一人的出生日期</label><input id="otherBirth" type="date"></div><div class="actions"><button class="btn" id="pairBtn">分析配對</button></div><div id="pairResult" class="copy" style="margin-top:14px">輸入第二人的生日，即可計算本命數互動。</div></div>
+<div class="tabcontent" id="yearly"><div id="yearlyText" class="copy"></div></div>
+<div class="tabcontent" id="benefit"><div id="benefitText" class="copy"></div></div>
+</section>
+<section class="panel"><h2>✧ 系統使用說明</h2><div class="copy">1. 輸入姓名與西元出生日期，按「開始批算」。
+2. 九宮格以出生日期中出現的數字及生涯運數呈現；天賦數請依完整教材規則填入。
+3. 連線分析依目前已提供的教材組合判斷：1.2.3、1.5.9、3.5.7、1.4.7、3.6.9、2.5.8、7.8.9、4.5.6。
+4. 流年以生日是否已過決定採用當年或前一年；流月＝流年＋月份，流日＝流月＋日期。
+5. 本系統依教材內容提供自我探索與規劃參考，不代表必然預測。</div></section>
+</main><footer>SASA LIFE NUMEROLOGY · 生命靈數是一種自我探索工具</footer>
+<script>
+const profiles={
+1:{name:'創造與自信',color:'紅色',traits:'獨立、自主、有自信、創新、主觀、愛面子',tree:'大樹',desc:'從無到有，創新能力強；自我意識高，重視專業與務實，喜歡單打獨鬥及主導。'},
+2:{name:'合作與協調',color:'橙色',traits:'協調、整合、可合夥、分工、合作、重細節',tree:'蔓藤草',desc:'善於察言觀色與溝通，重視群體、包容及團隊合作。'},
+3:{name:'溝通與靈敏',color:'鮮黃／鵝黃',traits:'機智、溝通、多才藝、創意、樂觀、孩子氣',tree:'野火',desc:'熱情、有創意、反應靈敏，爆發力強；有時容易急躁或後繼無力。'},
+4:{name:'穩定與執行',color:'綠色',traits:'穩健、執行、負責任、愛家、固執、專業',tree:'燭光火',desc:'重視穩定、安全、責任與執行，邏輯性強，適合組織管理。'},
+5:{name:'自由與表達',color:'天藍',traits:'社交、求知、表達強、積極、自由、愛冒險',tree:'大驛土',desc:'喜歡自由與個人空間，社交力強，適應變化，討厭被拘束。'},
+6:{name:'關懷與接納',color:'深藍',traits:'奉獻、助人、完美、和諧、安撫、重情義',tree:'軟土',desc:'富有包容心與奉獻精神，常協助他人，也容易心軟、為情所困。'},
+7:{name:'信任與謹慎',color:'紫色',traits:'理性、內斂、真理、敏銳、真摯、好分析',tree:'大金',desc:'重視專業、細節與金錢價值，理性謹慎，喜歡追根究柢。'},
+8:{name:'豐足與權力',color:'粉紅',traits:'率直、主控、肯行動、務實、認真、有遠見',tree:'熟金',desc:'具有領導與企劃特質，重視掌控、成果與實際回報。'},
+9:{name:'正直與智慧',color:'金黃',traits:'慈悲、執著、塑性高、空想、付出、重仁本',tree:'智水',desc:'熱情、樂於分享與助人，重視理想、關懷及成全他人。'} };
+const yearly={
+1:['春耕','新的開始、學習獨立、自我意識高','建立新格局與未來九年目標，培養領導力，朝既定方向前進。'],
+2:['春耕','重視群體合作、學習溝通','學習耐心配合、觀察與溝通；注意人事及客戶互動，慎選朋友，避免金錢擔保借貸。'],
+3:['夏耘','新的創意、注意力不集中、喜歡浪漫','適合腦力激盪、構思創意與調整模式；專注目標，避免受情緒影響。'],
+4:['夏耘','喜歡穩定、害怕變動、工作能力提升','重視組織、安全與穩健；做好時間管理，善用人脈及組織發展機會。'],
+5:['大地','變動的一年、愛好自由、多情、雜事多','變化較多、生活忙碌；學習圓融，耐心完成服務，累積認同與轉介。'],
+6:['大地','犧牲奉獻、事倍功半、轉型','留意情緒起伏，調適心態、提升專業，為下一階段的客戶與貴人做好準備。'],
+7:['秋收','直覺性高、對數字敏銳、正財運強','重視心靈成長與反省，教材描述貴人運較旺；善用機會並持續精進專業。'],
+8:['秋收','投資理財、財運旺','重視成果、理財及事業發展；提升專業與組織能力，把握階段性目標。'],
+9:['冬藏','慈悲成全、利他、付出','回顧過去、整理成果、規劃新方向，提升專業並為下一輪開始做準備。']};
+const connections={
+'123':['生活品質線、消費線、精神和諧線、美感藝術線、美食精緻線、不動產價值線、祖宗父母庇蔭線、任性線、理想線、反抗線','教材提及重視家人、喜歡嘗鮮及主導；缺2與家人有距離、互動較少。'],
+'159':['用心線、勞碌線、工作執著線、事業線、實踐線、努力線、業務線','教材描述樂在工作、主動積極、執行力強；未連線缺5可能動力不足、較隨遇而安。'],
+'357':['外緣線、異性欣賞線、倒吊線、外交線、好客線、四方助力線','教材描述容易得到異性緣協助；未連線缺5對感情較隨緣、缺3觀念較保守、缺7容易漏財。'],
+'147':['物質線、安全感線、理財線、金錢價值線、實際線、穩定線、理性線、四方貴人線','教材描述衣食無缺、重視穩定與理財；未連線缺4較缺安全感、缺7較難守財。'],
+'369':['第六感線、智慧線、感覺線、天才線、耐心線、夢幻線','教材描述會先設想較壞情況、未雨綢繆；未連線缺3或缺6被描述為較達觀、抗壓較強但相對保守。'],
+'258':['重情重義線、公關線、快樂線、熱心線、情緒化線、影響力中心','教材描述重情義與影響力；未連線缺2不善人際溝通、缺5較被動、缺8不喜管人或被管。'],
+'789':['權勢線、面子線、白手起家線、長輩貴人線、好運線、成就線、霸道線','教材描述老闆格、重視成本及投資報酬；未連線缺7較難守財、缺8企劃較弱、缺9較缺願景規劃。'],
+'456':['中階主管線、協調線、完美組織線、安撫線、宰相線','教材描述擅長組織協調與帶人；未連線缺4較缺安全感、缺5較被動、缺6不打沒把握的仗。']};
+const benefits=[['1.4.7','補財運','一輩子不愁吃穿、有財有庫'],['1.5.9','補工作運','增加企圖心、執行力'],['4.5.6','補升官運','中階主管運'],['3.5.7','補人緣桃花運','異性貴人多'],['7.8.9','補事業運','天生老闆運、長輩緣']];
+function reduce(n){while(n>9){n=String(n).split('').reduce((a,b)=>a+Number(b),0)}return n}
+function digitsDate(date){return date.replaceAll('-','').split('').map(Number).filter(n=>n>0)}
+function calcLife(date){return reduce(digitsDate(date).reduce((a,b)=>a+b,0))}
+function getData(date,talent=''){const [y,m,d]=date.split('-').map(Number);let ds=digitsDate(date),sum=ds.reduce((a,b)=>a+b,0),life=reduce(sum);let nums=new Set(ds);nums.add(life);if(talent)nums.add(Number(talent));return {y,m,d,ds,sum,life,nums,talent:talent?Number(talent):null}}
+function activeYear(data,now=new Date()){let current=now.getFullYear();let birthdayPassed=(now.getMonth()+1>data.m)||((now.getMonth()+1===data.m)&&now.getDate()>=data.d);return birthdayPassed?current:current-1}
+function flow(date,now=new Date()){let data=getData(date);let base=activeYear(data,now);let fy=reduce([...String(base)].reduce((a,b)=>a+Number(b),0)+data.m+data.d);let fm=reduce(fy+(now.getMonth()+1));let fd=reduce(fm+now.getDate());return {base,fy,fm,fd,month:now.getMonth()+1,day:now.getDate()}}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){let date=document.getElementById('birth').value;let talent=document.getElementById('talent').value.trim();let err=document.getElementById('error');err.textContent='';if(!date){err.textContent='請先輸入有效的出生日期。';return}let dt=new Date(date+'T12:00:00');if(Number.isNaN(dt.getTime())||dt>new Date()){err.textContent='出生日期無效，請確認日期。';return}if(talent&&(!/^[1-9]$/.test(talent))){err.textContent='天賦數請輸入1～9，或留白。';return}
+let x=getData(date,talent),f=flow(date);document.getElementById('personLabel').textContent=(document.getElementById('clientName').value.trim()||'個人命盤')+'｜'+date.replaceAll('-','/');document.getElementById('lifeNumber').textContent=x.life;document.getElementById('sumText').textContent=`出生數字總和 ${x.sum} → ${x.life}`;document.getElementById('yearNumber').textContent=f.fy;document.getElementById('yearSeason').textContent=`${f.base}流年｜${yearly[f.fy][0]}`;
+let grid='';for(let n=1;n<=9;n++){let marks=[];if(x.ds.includes(n))marks.push('● 生辰數');if(x.talent===n)marks.push('▲ 天賦數');if(x.life===n)marks.push('■ 生涯運數');grid+=`<div class="cell ${x.nums.has(n)?'':'missing'}"><div class="num">${n}</div><div class="marks">${marks.join('<br>')||'缺數'}</div></div>`}document.getElementById('ninegrid').innerHTML=grid;
+let missing=Array.from({length:9},(_,i)=>i+1).filter(n=>!x.nums.has(n));document.getElementById('chartSummary').innerHTML=`<b>生涯運數：</b>${x.life}（${profiles[x.life].name}）<br><b>生辰數：</b>${x.ds.join('、')}<br><b>天賦數：</b>${x.talent??'尚未輸入'}<br><b>缺數：</b>${missing.length?missing.join('、'):'無'}<br><b>命盤日期：</b>${date}<br><b>流年基準年：</b>${f.base}`;
+document.getElementById('personalityText').innerHTML=`<h3 style="color:#80699f">生涯運數 ${x.life}｜${profiles[x.life].name}</h3><p><b>代表色：</b>${profiles[x.life].color}</p><p><b>六大表徵：</b>${profiles[x.life].traits}</p><p><b>大樹性格：</b>${profiles[x.life].tree}</p><p>${profiles[x.life].desc}</p><div class="notice">以上為妳提供的教材特質摘要，作為自我理解與溝通參考。</div>`;
+let found=Object.entries(connections).filter(([k])=>k.split('').every(n=>x.nums.has(Number(n))));let con=`<p><b>目前缺數：</b>${missing.length?missing.join('、'):'無'}</p>`;if(found.length){found.forEach(([k,v])=>con+=`<div class="lineitem"><b>${k} 連線</b><p>${v[0]}</p><p>${v[1]}</p></div>`)}else con+='<p>目前命盤未形成已收錄的連線組合。</p>';con+='<div class="notice">連線只依已收到的八組教材規則判斷；天賦數未輸入時，可能影響連線結果。</div>';document.getElementById('connectionsText').innerHTML=con;
+document.getElementById('yearlyText').innerHTML=`<h3 style="color:#80699f">流年 ${f.fy}｜${yearly[f.fy][0]}</h3><p><b>生活態度：</b>${yearly[f.fy][1]}</p><p><b>事業規劃：</b>${yearly[f.fy][2]}</p><div class="metric"><small>流年／流月／流日</small><strong>${f.fy} ／ ${f.fm} ／ ${f.fd}</strong><p>流年基準年 ${f.base}；流月 ${f.month} 月；流日 ${f.month}/${f.day}</p></div><p class="hint">流年數＝基準年份各位數總和＋出生月份＋出生日期；流月＝流年＋當月；流日＝流月＋當日，均化為個位數。</p>`;
+document.getElementById('benefitText').innerHTML=benefits.map(b=>`<div class="lineitem"><b>${b[0]}｜${b[1]}</b><p>${b[2]}</p></div>`).join('');
+window.currentSasa={x,f,missing,found};}
+function pair(){let a=document.getElementById('birth').value,b=document.getElementById('otherBirth').value,out=document.getElementById('pairResult');if(!a||!b){out.textContent='請先輸入雙方生日。';return}let n1=calcLife(a),n2=calcLife(b),total=reduce(n1+n2);let descriptions={1:'容易各執己見，建議權責清楚、各自發揮。',2:'溝通能量強，喜歡對談，情感交流密切。',3:'歡喜冤家型，可能有小爭執，但也容易和好。',4:'有家人般的親切感，重視安定與安全感。',5:'忙碌互動型，生活與工作事項較多。',6:'互相奉獻、為對方著想，感情成分高。',7:'聚財組合，適合共同創造財富與工作成果。',8:'賺錢組合，適合務實討論工作與理財。',9:'彼此熱心、容易互相提醒，感情仍在。'};out.innerHTML=`<div class="metric"><small>雙方本命數</small><strong>${n1} ＋ ${n2} ＝ ${total}</strong><p>配對互動數 ${total}</p></div><p>${descriptions[total]}</p><p class="hint">依教材「自己的本命數＋對方的本命數」化為個位數，作為配對互動參考。</p>`}
+document.getElementById('calcBtn').addEventListener('click',render);document.getElementById('pairBtn').addEventListener('click',pair);document.getElementById('printBtn').addEventListener('click',()=>window.print());document.getElementById('resetBtn').addEventListener('click',()=>{document.getElementById('clientName').value='';document.getElementById('birth').value='';document.getElementById('talent').value='';document.getElementById('otherBirth').value='';document.getElementById('error').textContent='資料已清除，請重新輸入。'});
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.tabcontent').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab))}));
+let deferredPrompt;const installBtn=document.getElementById('installBtn');window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;installBtn.hidden=false});installBtn.addEventListener('click',async()=>{if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;installBtn.hidden=true}else alert('若使用 iPhone：Safari 開啟網站 → 分享 → 加入主畫面。若使用電腦 Chrome／Edge：網址列右側選擇安裝應用程式。')});if('serviceWorker'in navigator&&location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));render();
+</script></body></html>
